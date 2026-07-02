@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Data Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Manajemen Data Mahasiswa</h1>
+        
+        <div class="card">
+            <h2 id="form-title">Tambah Mahasiswa Baru</h2>
+            <form id="mahasiswa-form">
+                <input type="hidden" id="student-id">
+                <div class="form-group">
+                    <label>NIM</label>
+                    <input type="text" id="nim" required>
+                </div>
+                <div class="form-group">
+                    <label>Nama Lengkap</label>
+                    <input type="text" id="nama" required>
+                </div>
+                <div class="form-group">
+                    <label>Jurusan</label>
+                    <input type="text" id="jurusan" required>
+                </div>
+                <div class="button-group">
+                    <button type="submit" id="btn-save" class="btn btn-primary">Simpan Manual</button>
+                    <button type="button" id="btn-api" class="btn btn-secondary">Simpan + Cari Quote Otomatis (API)</button>
+                    <button type="button" id="btn-cancel" class="btn btn-danger hidden">Batal</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Daftar Mahasiswa</h2>
+            <table id="mahasiswa-table">
+                <thead>
+                    <tr>
+                        <th>NIM</th>
+                        <th>Nama</th>
+                        <th>Jurusan</th>
+                        <th>Motto/Quote (dari API)</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
